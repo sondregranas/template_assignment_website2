@@ -22,4 +22,13 @@ Then again, to use the same logic as before, one can imagine the scammers using 
 
 To sum up, one can say that when we’re talking about scams as systems in this way, it’s important to be attentive; to have some understanding of the technologies you use and how they might be used against you; and to spread your knowledge about it to those close to you. And lastly, to dance with the system, and to evolve with it. 
 
+### Sources
+Karner, L. (n.d.). Investeringssvindel i AI-æraen: Sådan gennemskuer du de 
+falske tilbud [Investment fraud in the AI era: How to see through the fake offers]. Nordea. https://www.nordea.com/da/nyhed/investeringssvindel-i-ai-aeraen-saadan-gennemskuer-du-de-falske-tilbud
+
+Meadows, D. (n.d.). Dancing with systems. The Academy for Systems 
+Change. https://donellameadows.org/archives/dancing-with-systems/ 
+
+Thomsen, C. B., & Hall, A. (2021). Jesper Buch bliver misbrugt i 
+Svindelannoncer på sociale medier: «Det slår mig lidt ihjel indeni» [Jesper Buch is being misused in scam ads on social media: «It kills me on the inside»]. DR. https://www.dr.dk/nyheder/penge/jesper-buch-bliver-misbrugt-i-svindelannoncer-paa-sociale-medier-det-slaar-mig-lidt 
 
