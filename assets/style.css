@@ -235,7 +235,3 @@ main img {
   margin: 0;
 }
 
-/* Hide the article carousel */
-section:has(#carouselMain) {
-  display: none;
-}
